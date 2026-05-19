@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json; nb=json.load\\(open\\('wine-quality.ipynb'\\)\\); print\\(f'Total cells: {len\\(nb[\\\\\"cells\\\\\"]\\)}'\\); [print\\(f'Cell {i}: {c[\\\\\"cell_type\\\\\"]} - {str\\(c[\\\\\"source\\\\\"]\\)[:120]}'\\) for i,c in enumerate\\(nb['cells']\\)]\")",
+      "Bash(python -c \"import pandas as pd; df=pd.read_csv\\('wine-quality.csv'\\); print\\(df.describe\\(\\).to_string\\(\\)\\); print\\('\\\\nQuality distribution:'\\); print\\(df['quality'].value_counts\\(\\).sort_index\\(\\)\\)\")"
+    ]
+  }
+}
